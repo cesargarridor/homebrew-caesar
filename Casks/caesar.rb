@@ -1,6 +1,6 @@
 cask "caesar" do
-  version "1.0.14"
-  sha256 "7bebfa6baa50252574212d58730559c978727e9d7e97d1097d64adbace68e773"
+  version "1.0.15"
+  sha256 "51ec62a93232ccb7df136532aeae5c86f7dd3d235d9235d63da1aa59c27b186e"
 
   url "https://github.com/cesargarridor/caesar/releases/download/v#{version}/Caesar_#{version}_universal.dmg"
   name "Caesar"
